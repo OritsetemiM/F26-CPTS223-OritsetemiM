@@ -1,0 +1,17 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Debug PA3",
+            "type": "lldb",
+            "request": "launch",
+            "program": "${workspaceFolder}/PA3/mainexe",
+            "cwd": "${workspaceFolder}/PA3",
+            "stdio": [
+                null,
+                null,
+                null
+            ]
+        }
+    ]
+}

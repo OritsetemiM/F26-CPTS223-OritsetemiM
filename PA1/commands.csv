@@ -1,0 +1,30 @@
+ls,"Lists files and directories",1
+cd,"Changes the current directory",1
+pwd,"Prints the current working directory",1
+mkdir,"Creates a new directory",1
+rmdir,"Removes an empty directory",2
+touch,"Creates a new empty file",1
+cp,"Copies files or directories",2
+mv,"Moves or renames files or directories",2
+rm,"Removes files or directories",2
+cat,"Displays the contents of a file",1
+less,"Displays file contents one screen at a time",2
+head,"Displays the first lines of a file",2
+tail,"Displays the last lines of a file",2
+grep,"Searches for matching text in files",2
+find,"Searches for files and directories",3
+wc,"Counts lines words and characters in a file",2
+sort,"Sorts lines of text",2
+uniq,"Removes or reports repeated adjacent lines",3
+echo,"Displays a line of text",1
+chmod,"Changes file or directory permissions",3
+chown,"Changes the owner of a file or directory",3
+man,"Displays the manual page for a command",1
+clear,"Clears the terminal screen",1
+history,"Displays previously entered commands",1
+whoami,"Displays the current username",1
+date,"Displays the current date and time",1
+ps,"Displays information about running processes",2
+kill,"Terminates a running process",3
+top,"Displays running processes and system resource usage",3
+df,"Displays available disk space on file systems",3
